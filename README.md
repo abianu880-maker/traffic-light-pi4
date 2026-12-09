@@ -1,6 +1,6 @@
 # Experiment 2: Traffic Light Control System Using Raspberry Pi 4
-## Name: PAVITHRA S
-## Reg No: 212225040298
+## Name: Abilasha R
+## Reg No: 2122250040010
 # Aim:
 To design and simulate a traffic light control system using Raspberry Pi 4 by interfacing Red, Yellow, and Green LEDs and implementing a programmed sequence to control traffic signal operations.
 
